@@ -13,8 +13,8 @@ I’m working with Dr. Ioannis Agadakos on how to tell whether an AI agent shoul
 **[Local AI Agent](https://github.com/marianaq11/local-ai-agent)**  
 I use Python and Ollama to study how an agent investigates simulated authentication logs. I’m interested in when it stops investigating and whether the evidence supports its conclusion.
 
-**Assistive robotics** · Design phase  
-My team is designing an AI-powered robot to assist people with disabilities as part of a robotics competition at Montclair State.
+**[Assistive Robot for Finding Everyday Items](https://github.com/marianaq11/assistive-robot)** · Python, SQLite  
+For a robotics competition at Montclair State, my team is designing a robot to help people with memory difficulties find everyday items. I built an offline prototype that remembers where someone last saw an item. Next, we’ll test whether camera suggestions reduce the number of keystrokes needed to enter item names.
 
 **Develop for Good** · Red de Impacto LATAM  
 I’m helping Red de Impacto LATAM organize its data. I used Python to combine six CSV files and flag possible duplicates, then created a data dictionary so the team could look up what each field means.
